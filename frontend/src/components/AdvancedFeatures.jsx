@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Brain, Cpu, TrendingUp, Database, RefreshCw, Zap, Globe, Link2, AlertTriangle } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 export function LearningSystem() {
   const [data, setData] = useState(null);

@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { Zap, Shield, LogIn } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 export default function Register() {
   const navigate = useNavigate();

@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import axios from 'axios';
 import { Send, Bot, User, Sparkles } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 const QUICK_QUESTIONS = [
   "Should I work now?",

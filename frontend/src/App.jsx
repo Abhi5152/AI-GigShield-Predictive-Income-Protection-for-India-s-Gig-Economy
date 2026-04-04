@@ -14,7 +14,7 @@ import IncomeStabilizer from './components/IncomeStabilizer';
 import { LearningSystem, PlatformIntegration } from './components/AdvancedFeatures';
 import LandingPage from './components/LandingPage';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from './config';
 
 const TABS = [
   { id: 'core', label: 'Command Center', icon: Shield },

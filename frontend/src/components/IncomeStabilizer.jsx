@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Wallet, TrendingUp, TrendingDown, Zap, Target, Flame } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 export default function IncomeStabilizer({ userId }) {
   const [data, setData] = useState(null);

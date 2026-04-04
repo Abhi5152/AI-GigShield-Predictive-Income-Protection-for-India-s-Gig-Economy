@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { MapPin, CloudRain, Car, AlertTriangle, CheckCircle } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 export default function RiskHeatmap({ userId }) {
   const [data, setData] = useState(null);

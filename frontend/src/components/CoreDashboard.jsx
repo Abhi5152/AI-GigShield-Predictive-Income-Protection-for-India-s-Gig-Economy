@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { Network, Activity, Battery, ShieldAlert, CheckCircle2, Lock, Cpu, Gauge, Zap } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 function WifiIcon({ pulse }) {
   const [op, setOp] = useState(1);

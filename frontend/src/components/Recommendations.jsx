@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Lightbulb, MapPin, TrendingUp, Clock } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000';
+import { API_URL } from '../config';
 
 export default function Recommendations({ userId }) {
   const [data, setData] = useState(null);
