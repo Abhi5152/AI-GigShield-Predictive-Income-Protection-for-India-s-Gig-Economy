@@ -2,6 +2,8 @@
 
 This repository contains the ultra-novel, highly-advanced implementation for **AI GigShield**, a next-gen parametric insurance platform designed for gig workers using IoT and Smart Contracts.
 
+**Demo Link:** [https://youtu.be/e3iXtJWUSdE](https://youtu.be/e3iXtJWUSdE)
+
 ## Advanced Features Implemented
 - **Ultra-Premium Cyberpunk Interface:** Built using advanced React, Glassmorphism, Neon glows, and an embedded Hacker-Terminal for real-time AI Neural logs.
 - **IoT Multimodal Telemetry Grid:** Simulates tracking 6 real-time parameters: Hardware Speed, Rain Intensity, Device Battery, Traffic Density, AQI Level, and Biometric Heart Rate.
